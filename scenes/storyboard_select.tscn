@@ -1,0 +1,77 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/storyboard_select.gd" id="1"]
+
+[node name="StoryboardSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+; PLACEHOLDER BACKGROUND - ganti dengan TextureRect, lihat PANDUAN_ASET.md
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14902, 0.180392, 0.223529, 1)
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 200.0
+offset_bottom = 60.0
+text = "< Back to Home"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+offset_left = -400.0
+offset_top = -180.0
+offset_right = 400.0
+offset_bottom = 180.0
+theme_override_constants/separation = 32
+
+[node name="Title" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Select a Story"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 48
+
+; ==========================================================
+; BUKU 1: "Coding Bunny" - dapat diklik, membuka act1_game.tscn
+; Ganti latar tombol ini dengan cover ilustrasi dari desainer
+; (lihat PANDUAN_ASET.md bagian "Mengganti Cover Buku").
+; ==========================================================
+[node name="BookBunny" type="Button" parent="VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(220, 300)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Coding Bunny"
+
+; ==========================================================
+; BUKU 2: "Coming Soon" - disabled, tampilan redup (modulate diset di script)
+; ==========================================================
+[node name="BookSoon" type="Button" parent="VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(220, 300)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+disabled = true
+text = "Coming Soon"

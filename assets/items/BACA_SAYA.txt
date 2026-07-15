@@ -1,0 +1,1 @@
+Taruh file texture item (barang yang bisa diklik/dikoleksi) di sini (format: PNG dengan latar transparan, disarankan 128x128 atau 256x256 px).
