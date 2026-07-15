@@ -1,0 +1,379 @@
+[gd_scene load_steps=9 format=3 uid="uid://v7gldluuni2"]
+
+[ext_resource type="Script" path="res://scenes/act_2_game.gd" id="1_jot2b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c58by"]
+bg_color = Color(0.950392, 0.556912, 0.63781, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekair"]
+bg_color = Color(0.819122, 0.670985, 0.326618, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcflt"]
+bg_color = Color(0.346372, 0.780049, 0.682519, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_afnlm"]
+bg_color = Color(0.595838, 0.685571, 0.918132, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5iquu"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d5gbt"]
+size = Vector2(57, 57)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ncfqo"]
+
+[node name="Act2Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jot2b")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="PanelWalk" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_top = 510.865
+offset_right = 1280.0
+offset_bottom = 570.865
+
+[node name="ColorRect" type="ColorRect" parent="PanelWalk"]
+layout_mode = 2
+color = Color(0.687215, 0.687215, 0.687215, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelWalk"]
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelWalk/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="PanelAdd" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_top = 597.11
+offset_right = 1280.0
+offset_bottom = 685.11
+
+[node name="ColorRect" type="ColorRect" parent="PanelAdd"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelAdd"]
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelAdd/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Kanan" type="Button" parent="PanelAdd/ScrollContainer/HBoxContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_c58by")
+text = ">
+"
+
+[node name="Kiri" type="Button" parent="PanelAdd/ScrollContainer/HBoxContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ekair")
+text = "<
+"
+
+[node name="Atas" type="Button" parent="PanelAdd/ScrollContainer/HBoxContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_kcflt")
+text = "^
+"
+
+[node name="Bawah" type="Button" parent="PanelAdd/ScrollContainer/HBoxContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_afnlm")
+text = "v"
+
+[node name="GO" type="Button" parent="."]
+layout_mode = 2
+offset_left = 1100.0
+offset_top = 511.0
+offset_right = 1280.0
+offset_bottom = 571.0
+text = "GO"
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 493.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_5iquu")
+
+[node name="Tile_1" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 97.0
+offset_right = 295.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Area2D" type="Area2D" parent="Panel/Tile_1"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Panel/Tile_1/Area2D"]
+position = Vector2(28.5, 28.5)
+shape = SubResource("RectangleShape2D_d5gbt")
+
+[node name="Tile_2" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 306.0
+offset_top = 97.0
+offset_right = 363.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_3" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 97.0
+offset_right = 431.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_4" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 442.0
+offset_top = 97.0
+offset_right = 499.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_5" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 510.0
+offset_top = 97.0
+offset_right = 567.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_6" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 578.0
+offset_top = 97.0
+offset_right = 635.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_7" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 646.0
+offset_top = 97.0
+offset_right = 703.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_8" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 714.0
+offset_top = 97.0
+offset_right = 771.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_9" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 97.0
+offset_right = 839.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_10" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 850.0
+offset_top = 97.0
+offset_right = 907.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_11" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 918.0
+offset_top = 97.0
+offset_right = 975.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_12" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 986.0
+offset_top = 97.0
+offset_right = 1043.0
+offset_bottom = 154.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Area2D" type="Area2D" parent="Panel/Tile_12"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Panel/Tile_12/Area2D"]
+position = Vector2(28.5, 28.5)
+shape = SubResource("RectangleShape2D_d5gbt")
+
+[node name="Tile_13" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 986.0
+offset_top = 164.0
+offset_right = 1043.0
+offset_bottom = 221.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_14" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 986.0
+offset_top = 231.0
+offset_right = 1043.0
+offset_bottom = 288.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_15" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 986.0
+offset_top = 302.0
+offset_right = 1043.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Area2D" type="Area2D" parent="Panel/Tile_15"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Panel/Tile_15/Area2D"]
+position = Vector2(28.5, 28.5)
+shape = SubResource("RectangleShape2D_d5gbt")
+
+[node name="Tile_16" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 918.0
+offset_top = 302.0
+offset_right = 975.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_17" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 850.0
+offset_top = 302.0
+offset_right = 907.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_18" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 302.0
+offset_right = 839.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_19" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 714.0
+offset_top = 302.0
+offset_right = 771.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_20" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 646.0
+offset_top = 302.0
+offset_right = 703.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_21" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 578.0
+offset_top = 302.0
+offset_right = 635.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_22" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 510.0
+offset_top = 302.0
+offset_right = 567.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_23" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 442.0
+offset_top = 302.0
+offset_right = 499.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_24" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 302.0
+offset_right = 431.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_25" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 306.0
+offset_top = 302.0
+offset_right = 363.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_26" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 302.0
+offset_right = 295.0
+offset_bottom = 359.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Area2D" type="Area2D" parent="Panel/Tile_26"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Panel/Tile_26/Area2D"]
+position = Vector2(28.5, 28.5)
+shape = SubResource("RectangleShape2D_d5gbt")
+
+[node name="Tile_27" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 231.0
+offset_right = 295.0
+offset_bottom = 288.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Tile_28" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 164.0
+offset_right = 295.0
+offset_bottom = 221.0
+color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[node name="Bunny" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bunny"]
+position = Vector2(20, 20)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_ncfqo")
+
+[node name="ColorRect" type="ColorRect" parent="Bunny"]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+color = Color(1, 0.184314, 1, 1)

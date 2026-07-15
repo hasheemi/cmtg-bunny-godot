@@ -1,0 +1,17 @@
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\bin\Debug\bunny2.deps.json
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\bin\Debug\bunny2.runtimeconfig.json
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\bin\Debug\bunny2.dll
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\bin\Debug\bunny2.pdb
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.csproj.AssemblyReference.cache
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.AssemblyInfoInputs.cache
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.AssemblyInfo.cs
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.csproj.CoreCompileInputs.cache
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.csproj.Up2Date
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.dll
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\refint\bunny2.dll
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.pdb
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\bunny2.genruntimeconfig.cache
+D:\Tugas Kuliah\kerjaan-ridwan-hashemi\.godot\mono\temp\obj\Debug\ref\bunny2.dll
